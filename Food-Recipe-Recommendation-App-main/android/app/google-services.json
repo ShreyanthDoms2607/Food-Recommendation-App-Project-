@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "75018585899",
+    "project_id": "quick-recipe-e6a7f",
+    "storage_bucket": "quick-recipe-e6a7f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:75018585899:android:638cc9b1d56f27c155676e",
+        "android_client_info": {
+          "package_name": "com.example.quick_recipe_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4wqwgGmCUZmrQptGCRMHv9ZczNtMAmNo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
